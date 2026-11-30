@@ -1,0 +1,6 @@
+{
+  "name": "JoziServe Civic Service Platform",
+  "description": "Centralised South African municipal service delivery reporting, GIS monitoring, omnichannel gateway simulator, and enterprise architecture suite for the City of Johannesburg pilot.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

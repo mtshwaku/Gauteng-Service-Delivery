@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Gauteng Service Delivary Reporting Platform Emblem">
+  <rect width="512" height="512" rx="96" fill="#fff1f2" />
+  <rect x="32" y="32" width="448" height="448" rx="72" fill="none" stroke="#fda4af" stroke-width="14" />
+  <path d="M256 112c-57.4 0-104 46.6-104 104 0 74.8 104 184 104 184s104-109.2 104-184c0-57.4-46.6-104-104-104z" fill="#e11d48" />
+  <circle cx="256" cy="216" r="42" fill="#fdf8f6" />
+  <rect x="210" y="352" width="92" height="18" rx="9" fill="#fb7185" />
+</svg>
